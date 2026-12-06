@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="argument_form_title">Tulis argumen</string>
+    <string name="hint_claim">Klaim (inti pendapatmu)</string>
+    <string name="hint_reason">Alasan</string>
+    <string name="hint_source">Sumber (opsional)</string>
+    <string name="label_choose_side">Pilih sisi debatmu</string>
+    <string name="side_lock_hint">Setelah mengirim argumen, kamu bergabung ke sisi ini dan tidak bisa pindah.</string>
+    <string name="side_fixed">Sisi debatmu: %1$s. Sisi tidak bisa diganti.</string>
+    <string name="action_write_argument">Tulis argumen</string>
+    <string name="action_send_argument">Kirim argumen</string>
+    <string name="argument_sent">Argumen terkirim</string>
+    <string name="argument_loading">Memuat argumen…</string>
+    <string name="argument_empty_column">Belum ada argumen</string>
+    <string name="argument_source">Sumber: %1$s</string>
+    <string name="argument_author">oleh %1$s</string>
+
+    <string name="participants_count_unlimited">Peserta: %1$d (tanpa batas)</string>
+    <string name="participants_count_limited">Peserta: %1$d dari %2$d kursi</string>
+    <string name="my_status_not_joined">Kamu belum bergabung. Menulis argumen pertama akan menggabungkanmu ke sisi yang kamu pilih.</string>
+    <string name="my_status_joined">Sisi debatmu: %1$s · Argumen tersisa: %2$d dari %3$d</string>
+
+    <string name="argument_hint_closed">Ruang sudah ditutup, argumen baru tidak bisa ditulis.</string>
+    <string name="argument_hint_full">Kuota peserta penuh. Kamu hanya bisa menonton.</string>
+    <string name="argument_hint_limit">Jatah argumenmu sudah habis.</string>
+
+    <string name="error_room_full">Kuota peserta sudah penuh. Kamu hanya bisa menonton.</string>
+    <string name="error_argument_limit">Jatah argumenmu sudah habis.</string>
+    <string name="error_side_empty">Pilih sisi: Pro atau Kontra</string>
+    <string name="error_claim_empty">Klaim tidak boleh kosong</string>
+    <string name="error_claim_short">Klaim minimal 10 karakter</string>
+    <string name="error_reason_empty">Alasan tidak boleh kosong</string>
+    <string name="error_reason_short">Alasan minimal 20 karakter</string>
+</resources>

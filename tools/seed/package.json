@@ -1,0 +1,14 @@
+{
+  "name": "adasudut-seed",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mengisi Firestore AdaSudut dengan data contoh untuk demo",
+  "scripts": {
+    "dry": "node seed.js --dry",
+    "seed": "node seed.js",
+    "seed:reset": "node seed.js --reset"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.7.0"
+  }
+}

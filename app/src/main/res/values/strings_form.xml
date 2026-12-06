@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_create_title">Buat topik baru</string>
+    <string name="form_edit_title">Edit topik</string>
+    <string name="hint_topic_title">Judul topik</string>
+    <string name="hint_topic_description">Deskripsi</string>
+    <string name="hint_topic_category">Kategori</string>
+    <string name="label_duration">Masa aktif ruang</string>
+    <string name="label_preset">Aturan ruang</string>
+
+    <string name="duration_1h">1 jam</string>
+    <string name="duration_6h">6 jam</string>
+    <string name="duration_24h">24 jam</string>
+    <string name="duration_3d">3 hari</string>
+    <string name="duration_7d">7 hari</string>
+
+    <string name="participants_unlimited">tanpa batas</string>
+    <string name="participants_limited">maks. %1$d</string>
+    <string name="preset_info">Peserta: %1$s · Argumen per orang: %2$d · Sanggahan per orang: %3$d</string>
+
+    <string name="action_create_topic">Buat topik</string>
+    <string name="action_save_changes">Simpan perubahan</string>
+    <string name="topic_created">Topik berhasil dibuat</string>
+    <string name="topic_updated">Perubahan disimpan</string>
+
+    <string name="error_topic_title_empty">Judul tidak boleh kosong</string>
+    <string name="error_topic_title_short">Judul minimal 5 karakter</string>
+    <string name="error_topic_description_empty">Deskripsi tidak boleh kosong</string>
+    <string name="error_topic_description_short">Deskripsi minimal 10 karakter</string>
+    <string name="error_category_empty">Pilih kategori</string>
+</resources>

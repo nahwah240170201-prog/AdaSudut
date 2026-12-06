@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_topic">Bagikan topik</string>
+    <string name="share_chooser_title">Bagikan topik lewat</string>
+    <string name="share_intro">Ayo berdebat di AdaSudut!</string>
+    <string name="share_votes">Suara sementara: Pro %1$d · Kontra %2$d</string>
+    <string name="share_no_app">Tidak ada aplikasi yang bisa dipakai untuk membagikan.</string>
+    <string name="share_failed">Gagal membuat kartu gambar. Coba lagi.</string>
+
+    <!-- Isi dengan link unduh APK (GitHub Releases) setelah rilis dibuat. Kosongkan jika belum ada. -->
+    <string name="share_app_link"></string>
+    <string name="share_download_prefix">Unduh AdaSudut: %1$s</string>
+
+    <string name="share_card_tagline">Arena debat Pro vs Kontra</string>
+    <string name="share_card_cta">Pilih sisimu di AdaSudut</string>
+    <string name="share_card_votes">%1$d suara</string>
+    <string name="share_card_open">Aktif · tutup %1$s</string>
+    <string name="share_card_closed">Debat sudah ditutup</string>
+</resources>

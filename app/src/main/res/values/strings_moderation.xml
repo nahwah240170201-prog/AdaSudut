@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tombol Sanggah di kartu argumen -->
+    <string name="action_rebut">Sanggah</string>
+
+    <!-- Balas sanggahan -->
+    <string name="action_reply">Balas</string>
+    <string name="reply_title">Balas sanggahan</string>
+    <string name="hint_reply">Tulis balasanmu</string>
+    <string name="action_send_reply">Kirim balasan</string>
+    <string name="reply_sent">Balasan terkirim</string>
+    <string name="reply_line">↳ %1$s: %2$s</string>
+    <string name="error_reply_empty">Balasan tidak boleh kosong</string>
+    <string name="error_reply_short">Balasan minimal 5 karakter</string>
+    <string name="error_reply_not_allowed">Hanya penulis argumen dan penulis sanggahan yang bisa membalas.</string>
+
+    <!-- Edit dan hapus argumen -->
+    <string name="argument_options">Opsi argumen</string>
+    <string name="edit_argument_title">Ubah argumen</string>
+    <string name="action_save">Simpan</string>
+    <string name="argument_edited">Argumen diperbarui</string>
+    <string name="delete_argument_title">Hapus argumen?</string>
+    <string name="delete_argument_message">Argumen ini akan disembunyikan dari ruang debat. Jatah argumenmu tidak dikembalikan, jadi pakai Ubah kalau hanya ingin memperbaikinya.</string>
+    <string name="argument_deleted">Argumen dihapus</string>
+    <string name="error_argument_not_owner">Hanya penulis yang bisa mengubah atau menghapus argumen ini.</string>
+
+    <!-- Laporkan konten -->
+    <string name="action_report">Laporkan</string>
+    <string name="report_title">Laporkan konten ini</string>
+    <string name="report_sent">Laporan terkirim. Terima kasih sudah menjaga ruang debat.</string>
+    <string-array name="report_reasons">
+        <item>Spam atau iklan</item>
+        <item>Ujaran kebencian atau pelecehan</item>
+        <item>Informasi menyesatkan</item>
+        <item>Tidak relevan dengan topik</item>
+        <item>Lainnya</item>
+    </string-array>
+
+    <!-- Notifikasi aktivitas debat -->
+    <string name="notif_activity_channel_name">Aktivitas debat</string>
+    <string name="notif_activity_channel_description">Pemberitahuan saat argumenmu disanggah atau sanggahanmu dibalas</string>
+    <string name="notif_activity_title">Aktivitas debat</string>
+    <string name="notif_activity_rebuttal">%1$s menyanggah argumenmu: %2$s</string>
+    <string name="notif_activity_reply">%1$s membalas di diskusi sanggahan: %2$s</string>
+    <string name="notif_activity_many">Ada %1$d aktivitas baru pada debatmu.</string>
+</resources>

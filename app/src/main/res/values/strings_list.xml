@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_hint">Cari judul atau isi topik</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_status_active">Aktif</string>
+    <string name="filter_status_closed">Selesai</string>
+    <string name="sort_newest">Terbaru</string>
+    <string name="sort_popular">Terpopuler</string>
+
+    <string name="topic_official_badge">Dari AdaSudut</string>
+    <string name="topic_status_open">Aktif · tutup %1$s</string>
+    <string name="topic_status_closed">Selesai</string>
+    <string name="topic_votes">Pro %1$d · Kontra %2$d</string>
+    <string name="topic_info">Oleh %1$s · %2$s</string>
+    <string name="topic_creator_unknown">Pengguna</string>
+
+    <string name="empty_no_match_title">Topik tidak ditemukan</string>
+    <string name="empty_no_match_message">Coba ubah kata kunci atau filter.</string>
+</resources>

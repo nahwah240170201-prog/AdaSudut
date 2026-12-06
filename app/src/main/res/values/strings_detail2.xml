@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_header_title">Detail ruang</string>
+    <string name="detail_status_open">Aktif · tutup %1$s</string>
+    <string name="detail_subtitle">%1$s · oleh %2$s</string>
+    <string name="action_back">Kembali</string>
+    <string name="more_options">Opsi topik</string>
+
+    <string name="stat_pro">Pro %1$d · %2$d%%</string>
+    <string name="stat_kontra">Kontra %1$d</string>
+    <string name="seats_unlimited">%1$d peserta</string>
+    <string name="seats_limited">%1$d dari %2$d kursi</string>
+    <string name="rules_line">Aturan ruang: %1$s · %2$s</string>
+
+    <string name="tab_pro">Pro · %1$d</string>
+    <string name="tab_kontra">Kontra · %1$d</string>
+
+    <string name="chip_convincing">Meyakinkan · %1$d</string>
+    <string name="chip_rebut">Sanggahan</string>
+    <string name="chip_rebut_count">Sanggahan · %1$d</string>
+
+    <string name="panel_status_joined">Sisi debatmu: %1$s · Sisa argumen %2$d dari %3$d · Sisa sanggahan %4$d dari %5$d</string>
+</resources>

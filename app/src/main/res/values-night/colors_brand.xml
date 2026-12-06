@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="header_start">#0F2557</color>
+    <color name="header_end">#1B5C94</color>
+    <color name="header_accent">#1F7C86</color>
+</resources>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/todayFragment">
+
+    <fragment
+        android:id="@+id/todayFragment"
+        android:name="com.adasudut.app.ui.main.TodayFragment"
+        android:label="@string/nav_today" />
+
+    <fragment
+        android:id="@+id/exploreFragment"
+        android:name="com.adasudut.app.ui.main.ExploreFragment"
+        android:label="@string/nav_explore" />
+
+    <fragment
+        android:id="@+id/createFragment"
+        android:name="com.adasudut.app.ui.main.TopicFormFragment"
+        android:label="@string/nav_create" />
+
+    <fragment
+        android:id="@+id/editTopicFragment"
+        android:name="com.adasudut.app.ui.main.TopicFormFragment"
+        android:label="@string/form_edit_title">
+        <argument
+            android:name="topicId"
+            android:defaultValue=""
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/topicDetailFragment"
+        android:name="com.adasudut.app.ui.main.TopicDetailFragment"
+        android:label="@string/detail_title">
+        <argument
+            android:name="topicId"
+            android:defaultValue=""
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/argumentFormFragment"
+        android:name="com.adasudut.app.ui.main.ArgumentFormFragment"
+        android:label="@string/argument_form_title">
+        <argument
+            android:name="topicId"
+            android:defaultValue=""
+            app:argType="string" />
+        <argument
+            android:name="side"
+            android:defaultValue=""
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/argumentDetailFragment"
+        android:name="com.adasudut.app.ui.main.ArgumentDetailFragment"
+        android:label="@string/argument_detail_title">
+        <argument
+            android:name="topicId"
+            android:defaultValue=""
+            app:argType="string" />
+        <argument
+            android:name="argId"
+            android:defaultValue=""
+            app:argType="string" />
+        <argument
+            android:name="focusRebuttal"
+            android:defaultValue="false"
+            app:argType="boolean" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.adasudut.app.ui.main.ProfileFragment"
+        android:label="@string/nav_profile" />
+</navigation>

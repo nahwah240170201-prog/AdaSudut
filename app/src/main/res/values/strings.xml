@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AdaSudut</string>
+    <string name="tagline">Arena debat Pro vs Kontra</string>
+
+    <!-- Login dan daftar -->
+    <string name="login_title">Masuk</string>
+    <string name="login_subtitle">Masuk untuk bergabung di ruang debat.</string>
+    <string name="register_title">Buat akun</string>
+    <string name="register_subtitle">Gabung dan mulai berdebat dengan sehat.</string>
+    <string name="hint_name">Nama lengkap</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Kata sandi</string>
+    <string name="hint_confirm_password">Konfirmasi kata sandi</string>
+    <string name="action_login">Masuk</string>
+    <string name="action_register">Daftar</string>
+    <string name="prompt_no_account">Belum punya akun? Daftar</string>
+    <string name="prompt_have_account">Sudah punya akun? Masuk</string>
+
+    <!-- Navigasi -->
+    <string name="nav_today">Hari Ini</string>
+    <string name="nav_explore">Jelajah</string>
+    <string name="nav_create">Buat</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Layar sementara (diisi di tahap berikutnya) -->
+    <string name="empty_today_title">Belum ada topik hari ini</string>
+    <string name="empty_today_message">Belum ada topik aktif. Buat topik di tab Buat, atau tarik layar ke bawah untuk memuat ulang.</string>
+    <string name="empty_explore_title">Belum ada topik</string>
+    <string name="empty_explore_message">Jadilah yang pertama membuat topik di tab Buat.</string>
+    <string name="empty_create_title">Buat topik baru</string>
+    <string name="empty_create_message">Form pembuatan topik akan tersedia di sini.</string>
+
+    <!-- Profil -->
+    <string name="profile_username">\@%1$s</string>
+    <string name="profile_points">Poin: %1$d</string>
+    <string name="profile_streak">Streak: %1$d hari</string>
+    <string name="logout_title">Keluar dari akun?</string>
+    <string name="logout_message">Kamu perlu masuk lagi untuk membuka AdaSudut.</string>
+    <string name="action_logout">Keluar</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_retry">Coba lagi</string>
+
+    <!-- Pesan validasi -->
+    <string name="error_name_empty">Nama tidak boleh kosong</string>
+    <string name="error_name_short">Nama minimal 3 karakter</string>
+    <string name="error_username_empty">Username tidak boleh kosong</string>
+    <string name="error_username_invalid">Username 3-20 karakter: huruf, angka, atau garis bawah</string>
+    <string name="error_email_empty">Email tidak boleh kosong</string>
+    <string name="error_email_invalid">Format email tidak valid</string>
+    <string name="error_password_empty">Kata sandi tidak boleh kosong</string>
+    <string name="error_password_short">Kata sandi minimal 6 karakter</string>
+    <string name="error_confirm_empty">Konfirmasi kata sandi tidak boleh kosong</string>
+    <string name="error_confirm_mismatch">Konfirmasi kata sandi tidak sama</string>
+
+    <!-- Pesan error dari server -->
+    <string name="error_unknown">Terjadi kesalahan. Silakan coba lagi.</string>
+    <string name="error_network">Tidak ada koneksi internet. Periksa jaringanmu.</string>
+    <string name="error_permission">Kamu tidak punya izin untuk aksi ini.</string>
+    <string name="error_session_expired">Sesi berakhir. Silakan masuk lagi.</string>
+    <string name="error_weak_password">Kata sandi terlalu lemah.</string>
+    <string name="error_email_in_use">Email sudah terdaftar.</string>
+    <string name="error_user_not_found">Akun tidak ditemukan.</string>
+    <string name="error_invalid_credentials">Email atau kata sandi salah.</string>
+    <string name="error_too_many_requests">Terlalu banyak percobaan. Coba lagi nanti.</string>
+</resources>

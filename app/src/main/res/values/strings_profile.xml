@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stat_points">Poin</string>
+    <string name="stat_streak">Streak</string>
+    <string name="stat_arguments">Argumen</string>
+
+    <string name="level_label">L%1$d</string>
+    <string name="level_next">%1$d poin lagi menuju Level %2$d</string>
+    <string-array name="level_names">
+        <item>Debater Baru</item>
+        <item>Debater Pemula</item>
+        <item>Debater Muda</item>
+        <item>Debater Andal</item>
+        <item>Debater Ulung</item>
+        <item>Maestro Debat</item>
+    </string-array>
+
+    <string name="badges_title">Lencana</string>
+    <string name="badge_opener">Pembuka</string>
+    <string name="badge_creator">Pencipta</string>
+    <string name="badge_convincing">Meyakinkan</string>
+    <string name="badge_streak">Streak 3</string>
+    <string name="badge_desc_earned">%1$s, sudah diraih</string>
+    <string name="badge_desc_locked">%1$s, belum diraih</string>
+
+    <string name="my_topics_title">Topik saya · %1$d</string>
+    <string name="my_topics_empty">Kamu belum membuat topik. Ketuk Buat untuk memulai.</string>
+    <string name="error_stats_index">Statistik belum siap. Pastikan indeks Firestore sudah dibuat.</string>
+</resources>

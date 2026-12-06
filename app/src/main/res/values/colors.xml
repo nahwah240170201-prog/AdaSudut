@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#1E3F8F</color>
+
+    <!-- Header gradasi (tema terang) -->
+    <color name="header_start">#1B3A85</color>
+    <color name="header_end">#2A7FC4</color>
+    <color name="header_accent">#2E9AA6</color>
+
+    <!-- Tema terang -->
+    <color name="md_light_primary">#2457A6</color>
+    <color name="md_light_on_primary">#FFFFFF</color>
+    <color name="md_light_primary_container">#D6E3FF</color>
+    <color name="md_light_on_primary_container">#0A2457</color>
+    <color name="md_light_secondary">#51607F</color>
+    <color name="md_light_on_secondary">#FFFFFF</color>
+    <color name="md_light_secondary_container">#DCE6FA</color>
+    <color name="md_light_on_secondary_container">#142340</color>
+    <color name="md_light_tertiary">#1F8A96</color>
+    <color name="md_light_on_tertiary">#FFFFFF</color>
+    <color name="md_light_tertiary_container">#C9EEF2</color>
+    <color name="md_light_on_tertiary_container">#00363C</color>
+    <color name="md_light_surface">#FFFFFF</color>
+    <color name="md_light_on_surface">#111827</color>
+    <color name="md_light_surface_variant">#E3E9F6</color>
+    <color name="md_light_on_surface_variant">#55627C</color>
+    <color name="md_light_outline">#8591AB</color>
+    <color name="md_light_outline_variant">#C9D3E8</color>
+    <color name="md_light_background">#ECF1FC</color>
+    <color name="md_light_error">#BA1A1A</color>
+    <color name="md_light_on_error">#FFFFFF</color>
+    <color name="md_light_container_lowest">#FFFFFF</color>
+    <color name="md_light_container_low">#F6F8FE</color>
+    <color name="md_light_container">#F0F4FC</color>
+    <color name="md_light_container_high">#E9EEF9</color>
+    <color name="md_light_container_highest">#E2E8F5</color>
+
+    <!-- Tema gelap -->
+    <color name="md_dark_primary">#9DBDFF</color>
+    <color name="md_dark_on_primary">#06285E</color>
+    <color name="md_dark_primary_container">#1D417F</color>
+    <color name="md_dark_on_primary_container">#D6E3FF</color>
+    <color name="md_dark_secondary">#B7C4E2</color>
+    <color name="md_dark_on_secondary">#21304F</color>
+    <color name="md_dark_secondary_container">#38476A</color>
+    <color name="md_dark_on_secondary_container">#DCE6FA</color>
+    <color name="md_dark_tertiary">#6FD3DE</color>
+    <color name="md_dark_on_tertiary">#00363C</color>
+    <color name="md_dark_tertiary_container">#004F57</color>
+    <color name="md_dark_on_tertiary_container">#C9EEF2</color>
+    <color name="md_dark_surface">#151B2B</color>
+    <color name="md_dark_on_surface">#E6EAF5</color>
+    <color name="md_dark_surface_variant">#2E3850</color>
+    <color name="md_dark_on_surface_variant">#B4BED6</color>
+    <color name="md_dark_outline">#7F8AA3</color>
+    <color name="md_dark_outline_variant">#3A455E</color>
+    <color name="md_dark_background">#0D111C</color>
+    <color name="md_dark_error">#FFB4AB</color>
+    <color name="md_dark_on_error">#690005</color>
+    <color name="md_dark_container_lowest">#0B0F17</color>
+    <color name="md_dark_container_low">#141A27</color>
+    <color name="md_dark_container">#192032</color>
+    <color name="md_dark_container_high">#222B40</color>
+    <color name="md_dark_container_highest">#2C3650</color>
+</resources>

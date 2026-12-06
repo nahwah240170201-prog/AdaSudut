@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_title">Detail ruang</string>
+    <string name="detail_creator">Dibuat oleh %1$s</string>
+    <string name="vote_pro">Pro</string>
+    <string name="vote_kontra">Kontra</string>
+    <string name="detail_arguments_title">Argumen</string>
+    <string name="detail_arguments_empty">Kolom argumen Pro dan Kontra akan tersedia di tahap berikutnya.</string>
+
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Hapus</string>
+    <string name="delete_title">Hapus topik?</string>
+    <string name="delete_message">Topik “%1$s” akan dihapus permanen dan tidak bisa dikembalikan.</string>
+    <string name="topic_deleted">Topik dihapus</string>
+</resources>

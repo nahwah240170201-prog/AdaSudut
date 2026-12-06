@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vote_choose_pro">Pilih Pro</string>
+    <string name="vote_choose_kontra">Pilih Kontra</string>
+    <string name="vote_current_pro">Suaramu: Pro</string>
+    <string name="vote_current_kontra">Suaramu: Kontra</string>
+    <string name="vote_none">Kamu belum memberi suara.</string>
+    <string name="vote_closed">Ruang sudah ditutup, suara tidak bisa diubah.</string>
+    <string name="vote_load_failed">Suaramu gagal dimuat.</string>
+    <string name="vote_saved">Suaramu tersimpan</string>
+    <string name="error_topic_closed">Ruang debat sudah ditutup.</string>
+</resources>

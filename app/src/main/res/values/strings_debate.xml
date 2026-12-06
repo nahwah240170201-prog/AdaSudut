@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="argument_detail_title">Detail argumen</string>
+    <string name="argument_convincing_count">Meyakinkan: %1$d</string>
+
+    <string name="convince_button">Meyakinkan · %1$d</string>
+    <string name="convince_hint_own">Kamu tidak bisa menilai argumenmu sendiri.</string>
+    <string name="convince_hint_closed">Ruang sudah ditutup, penilaian tidak bisa diubah.</string>
+    <string name="convince_hint_done">Kamu menilai argumen ini meyakinkan. Ketuk lagi untuk membatalkan.</string>
+
+    <string name="rebuttal_title">Sanggahan</string>
+    <string name="hint_rebuttal">Tulis sanggahanmu</string>
+    <string name="action_send_rebuttal">Kirim sanggahan</string>
+    <string name="rebuttal_sent">Sanggahan terkirim</string>
+    <string name="rebuttal_empty">Belum ada sanggahan.</string>
+    <string name="rebuttal_loading">Memuat sanggahan…</string>
+    <string name="rebuttal_meta">%1$s · oleh %2$s</string>
+    <string name="rebuttal_quota">Sanggahan tersisa: %1$d dari %2$d</string>
+    <string name="rebuttal_hint_closed">Ruang sudah ditutup, sanggahan baru tidak bisa ditulis.</string>
+    <string name="rebuttal_hint_not_joined">Tulis argumen dulu untuk bergabung sebelum menyanggah.</string>
+    <string name="rebuttal_hint_same_side">Sanggahan hanya untuk argumen dari sisi lawan.</string>
+    <string name="rebuttal_hint_limit">Jatah sanggahanmu sudah habis.</string>
+
+    <string name="error_argument_not_found">Argumen tidak ditemukan atau sudah dihapus.</string>
+    <string name="error_convince_own">Kamu tidak bisa menilai argumenmu sendiri.</string>
+    <string name="error_rebuttal_not_joined">Tulis argumen dulu untuk bergabung sebelum menyanggah.</string>
+    <string name="error_rebuttal_same_side">Sanggahan hanya untuk argumen dari sisi lawan.</string>
+    <string name="error_rebuttal_limit">Jatah sanggahanmu sudah habis.</string>
+    <string name="error_rebuttal_empty">Sanggahan tidak boleh kosong</string>
+    <string name="error_rebuttal_short">Sanggahan minimal 10 karakter</string>
+</resources>

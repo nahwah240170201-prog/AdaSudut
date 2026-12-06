@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Preset ruang -->
+    <string name="preset_santai">Santai</string>
+    <string name="preset_standar">Standar</string>
+    <string name="preset_arena">Arena</string>
+
+    <!-- Kategori topik -->
+    <string-array name="categories">
+        <item>Kampus</item>
+        <item>Teknologi</item>
+        <item>Aceh</item>
+        <item>Gaya Hidup</item>
+        <item>Hiburan</item>
+    </string-array>
+
+    <!-- Error topik -->
+    <string name="error_topic_not_found">Topik tidak ditemukan atau sudah dihapus.</string>
+</resources>

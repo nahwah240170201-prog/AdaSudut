@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notif_channel_name">Topik harian</string>
+    <string name="notif_channel_description">Pengingat Topik Hari Ini dari AdaSudut</string>
+    <string name="notif_title">Topik Hari Ini</string>
+    <string name="notif_text_topic">Topik hari ini: %1$s</string>
+    <string name="notif_text_generic">Ada ruang debat menantimu. Buka AdaSudut dan pilih sisimu.</string>
+
+    <string name="settings_notification_title">Notifikasi harian</string>
+    <string name="settings_notification_desc">Pengingat Topik Hari Ini setiap pukul 07.00</string>
+    <string name="action_test_notification">Uji notifikasi sekarang</string>
+    <string name="notif_enabled">Notifikasi harian aktif, setiap pukul 07.00</string>
+    <string name="notif_disabled">Notifikasi harian dimatikan</string>
+    <string name="notif_test_sent">Notifikasi uji dikirim. Cek bilah notifikasi.</string>
+    <string name="notif_permission_denied">Izin notifikasi ditolak, jadi notifikasi tidak bisa tampil.</string>
+    <string name="action_open_settings">Pengaturan</string>
+</resources>

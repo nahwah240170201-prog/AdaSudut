@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="greeting_hello">Halo, %1$s</string>
+    <string name="greeting_subtitle">Siap berdebat hari ini?</string>
+    <string name="greeting_fallback_name">Debater</string>
+    <string name="avatar_official">AS</string>
+    <string name="bell_description">Pengaturan notifikasi</string>
+
+    <string name="hero_closing_title">Tutup %1$s lagi</string>
+    <string name="hero_subtitle_not_voted">Pilih sisimu sebelum ruang ditutup</string>
+    <string name="hero_subtitle_voted">Suaramu sudah masuk. Tulis argumenmu sekarang</string>
+    <string name="hero_closed_title">Ruang hari ini sudah ditutup</string>
+    <string name="hero_subtitle_closed">Lihat hasil dan argumen akhirnya</string>
+    <string name="hero_no_topic_title">Belum ada topik resmi hari ini</string>
+    <string name="hero_no_topic_subtitle">Jelajahi topik buatan pengguna</string>
+    <string name="hero_button_continue">Lanjut debat →</string>
+    <string name="hero_button_results">Lihat hasil →</string>
+    <string name="hero_button_explore">Jelajahi →</string>
+
+    <string name="today_badge">Topik Hari Ini</string>
+    <string name="percent_pro">Pro %1$d%%</string>
+    <string name="percent_kontra">Kontra %1$d%%</string>
+    <string name="today_votes_open">%1$d suara · tutup %2$s</string>
+    <string name="today_votes_closed">%1$d suara · ditutup</string>
+    <string name="today_no_votes">Belum ada suara</string>
+    <string name="vote_selected_pro">✓ Pro</string>
+    <string name="vote_selected_kontra">✓ Kontra</string>
+    <string name="vote_switch_pro">Pindah ke Pro</string>
+    <string name="vote_switch_kontra">Pindah ke Kontra</string>
+
+    <string name="quick_menu_title">Menu cepat</string>
+    <string name="quick_aceh">Aceh</string>
+    <string name="quick_newest">Terbaru</string>
+    <string name="quick_popular">Terpopuler</string>
+    <string name="quick_closed">Selesai</string>
+    <string name="trending_title">Sedang ramai</string>
+    <string name="trending_subtitle">Lagi ramai · %1$d suara</string>
+    <string name="see_all_topics">Lihat semua topik →</string>
+
+    <string name="duration_days">%1$d hari</string>
+    <string name="duration_hours">%1$d jam</string>
+    <string name="duration_minutes">%1$d menit</string>
+    <string name="ago_now">baru saja</string>
+    <string name="ago_minutes">%1$d mnt lalu</string>
+    <string name="ago_hours">%1$d jam lalu</string>
+    <string name="ago_days">%1$d hari lalu</string>
+
+    <string name="chip_pro_count">Pro %1$d</string>
+    <string name="chip_kontra_count">Kontra %1$d</string>
+    <string name="filter_status_label">Status: %1$s</string>
+    <string name="clear_search">Hapus pencarian</string>
+</resources>

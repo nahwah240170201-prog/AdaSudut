@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="leaderboard_title">Peringkat minggu ini</string>
+    <string name="leaderboard_points">%1$d poin</string>
+    <string name="leaderboard_you">Kamu</string>
+    <string name="leaderboard_loading">Memuat peringkat…</string>
+    <string name="leaderboard_empty">Belum ada aktivitas minggu ini. Jadilah yang pertama menulis argumen!</string>
+    <string name="leaderboard_not_ranked">Kamu belum masuk peringkat. Tulis argumen minggu ini untuk mendapat poin.</string>
+    <string name="error_leaderboard_index">Peringkat belum siap. Pastikan indeks Firestore sudah dibuat.</string>
+</resources>

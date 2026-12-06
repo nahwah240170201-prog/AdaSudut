@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="topic_pro">#6FD3A0</color>
+    <color name="topic_pro_container">#173B2A</color>
+    <color name="topic_kontra">#FFA571</color>
+    <color name="topic_kontra_container">#4A2A17</color>
+</resources>
