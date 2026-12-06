@@ -1,0 +1,18 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Rahasia: jangan di-commit
+*.jks
+*.keystore
+keystore.properties
+tools/seed/node_modules/
+tools/seed/serviceAccountKey.json
+.kotlin/
