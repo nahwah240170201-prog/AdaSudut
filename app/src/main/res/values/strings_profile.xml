@@ -26,4 +26,7 @@
     <string name="my_topics_title">Topik saya · %1$d</string>
     <string name="my_topics_empty">Kamu belum membuat topik. Ketuk Buat untuk memulai.</string>
     <string name="error_stats_index">Statistik belum siap. Pastikan indeks Firestore sudah dibuat.</string>
+
+    <string name="settings_dark_mode_title">Mode gelap</string>
+    <string name="settings_dark_mode_desc">Gunakan tampilan gelap agar lebih nyaman di malam hari</string>
 </resources>

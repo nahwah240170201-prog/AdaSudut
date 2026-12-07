@@ -25,8 +25,10 @@ import com.adasudut.app.ui.auth.LoginActivity
 import com.adasudut.app.util.NotificationHelper
 import com.adasudut.app.util.NotificationPrefs
 import com.adasudut.app.util.Resource
+import com.adasudut.app.util.ThemePrefs
 import com.adasudut.app.util.displayHandle
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
+import com.google.android.material.materialswitch.MaterialSwitch
 import com.google.android.material.snackbar.Snackbar
 
 class ProfileFragment : Fragment() {
@@ -75,7 +77,10 @@ class ProfileFragment : Fragment() {
         binding.btnTestNotification.setOnClickListener { requestOrRun(PendingAction.SEND_TEST) }
 
         // Status saklar selalu dibaca dari penyimpanan, bukan dari state layar
-        setSwitchSilently(NotificationPrefs.isDailyEnabled(requireContext()))
+        setDailySwitchSilently(NotificationPrefs.isDailyEnabled(requireContext()))
+        binding.switchDarkMode.setCheckedSilently(ThemePrefs.isDarkEnabled(requireContext())) { isChecked ->
+            ThemePrefs.setDarkEnabled(requireContext(), isChecked)
+        }
 
         renderProfile(null)
         viewModel.profile.observe(viewLifecycleOwner) { renderProfile(it) }
@@ -207,15 +212,15 @@ class ProfileFragment : Fragment() {
     // ---- Notifikasi harian ----
 
     /** Mengubah posisi saklar tanpa memicu aksi, lalu memasang kembali pendengarnya. */
-    private fun setSwitchSilently(checked: Boolean) {
-        binding.switchDaily.setOnCheckedChangeListener(null)
-        binding.switchDaily.isChecked = checked
-        binding.switchDaily.setOnCheckedChangeListener { _, isChecked ->
-            if (isChecked) {
-                requestOrRun(PendingAction.ENABLE_DAILY)
-            } else {
-                disableDaily()
-            }
+    private fun MaterialSwitch.setCheckedSilently(checked: Boolean, onChanged: (Boolean) -> Unit) {
+        setOnCheckedChangeListener(null)
+        isChecked = checked
+        setOnCheckedChangeListener { _, isChecked -> onChanged(isChecked) }
+    }
+
+    private fun setDailySwitchSilently(checked: Boolean) {
+        binding.switchDaily.setCheckedSilently(checked) { isChecked ->
+            if (isChecked) requestOrRun(PendingAction.ENABLE_DAILY) else disableDaily()
         }
     }
 
@@ -245,7 +250,7 @@ class ProfileFragment : Fragment() {
             run(action)
         } else {
             // Izin ditolak: saklar kembali sesuai pilihan tersimpan, app tetap berjalan normal
-            setSwitchSilently(NotificationPrefs.isDailyEnabled(requireContext()))
+            setDailySwitchSilently(NotificationPrefs.isDailyEnabled(requireContext()))
             Snackbar.make(binding.root, R.string.notif_permission_denied, Snackbar.LENGTH_LONG)
                 .setAction(R.string.action_open_settings) { openNotificationSettings() }
                 .show()
@@ -256,7 +261,7 @@ class ProfileFragment : Fragment() {
         val context = requireContext()
         NotificationPrefs.setDailyEnabled(context, true)
         DailyReminderScheduler.enable(context)
-        setSwitchSilently(true)
+        setDailySwitchSilently(true)
         Toast.makeText(context, R.string.notif_enabled, Toast.LENGTH_SHORT).show()
     }
 
