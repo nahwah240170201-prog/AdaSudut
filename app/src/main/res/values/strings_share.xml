@@ -8,7 +8,7 @@
     <string name="share_failed">Gagal membuat kartu gambar. Coba lagi.</string>
 
     <!-- Isi dengan link unduh APK (GitHub Releases) setelah rilis dibuat. Kosongkan jika belum ada. -->
-    <string name="share_app_link"></string>
+    <string name="share_app_link">https://github.com/nahwah240170201-prog/AdaSudut/releases/tag/v1.0.0</string>
     <string name="share_download_prefix">Unduh AdaSudut: %1$s</string>
 
     <string name="share_card_tagline">Arena debat Pro vs Kontra</string>
